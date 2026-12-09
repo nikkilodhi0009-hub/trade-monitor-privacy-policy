@@ -17,7 +17,7 @@
 </head>
 <body>
   <h1>Trade Monitor Privacy Policy</h1>
-  <p><strong>Last updated:</strong> 24 November 2026<br>
+  <p><strong>Last updated:</strong> 9 December 2026<br>
      <strong>Publisher:</strong> Nikki Lodhi</p>
 
   <h2>About Trade Monitor</h2>
@@ -25,7 +25,7 @@
 
   <h2>Information processed by the app</h2>
   <p>You do not need to create an account or enter your name, email address, payment details or brokerage credentials. The app does not send your signal history to a server operated by Nikki Lodhi. Signal history, monitoring preferences, notification preferences, and the most recent 10 entry-notification records are stored locally on your device. On Android, app-data backup is disabled. On Apple devices, local app data is managed by the operating system and may be included in device backups according to your device settings. Clearing app data or uninstalling the app removes its local app data.</p>
-  <p>While the Android app is open in the foreground, it sends a random temporary session ID to the Trade Monitor service about every 30 seconds so the Home screen can show an approximate count of active app sessions. The ID is generated for that app session, is not linked to an account or device identity, and is kept only in server memory; inactive sessions expire after about 75 seconds and server restarts clear the count. The service processes the network connection, including IP address, to return the count. No signal or notification history is sent for this feature.</p>
+  <p>While the Android app is open in the foreground, it signs in anonymously to Firebase Authentication and sends a random temporary app-session ID, platform, and device model to Firebase Realtime Database in Singapore. The Home screen can show models of currently active devices. Firebase receives network connection information, including IP address. The session is removed when the app stops or disconnects. These records are not linked to a personal device name. Signal and notification history are not sent for this feature. Firebase handles information it receives under Google’s privacy terms.</p>
   <p>If you enable notifications and start a pair on iOS, the app sends your APNs device token, selected pair, and subscription expiry to the Trade Monitor push service hosted by Cloudflare so it can deliver entry alerts while the app is in the background. The service retains this subscription only while monitoring is active (up to 30 minutes for Free/Lite, or until you stop for Max). Entry alerts include the pair, direction, entry price, and signal time. Exit events do not send notifications. You can disable notifications per pair in the app; stopping a pair removes its subscription.</p>
 
   <h2>Market data — Bitget</h2>
@@ -45,13 +45,13 @@
   <p>The app does not use a first-party analytics or third-party crash-reporting SDK. When you enable Offers, Unity/Tapjoy measures Offerwall views and interactions as described above. Nikki Lodhi does not sell personal information collected through the app.</p>
 
   <h2>Permissions and controls</h2>
-  <p>Internet access is used for market data, Unity LevelPlay ads on Android, and the optional Unity Offerwall after you enable Offers; on Apple devices it may also be used for the country-code check described above and Google AdMob ads. Notification permission is optional and controls whether local and remote entry signal notifications can be shown. You can enable or disable alerts separately for each pair in the iOS Home screen. The app does not request precise device location. You can choose Not now in the Offerwall disclosure and continue without connecting the Offerwall SDK, stop monitoring in the app, and change notification permission in your device settings.</p>
+  <p>Internet access is used for market data, Firebase active-device presence and Unity LevelPlay ads on Android; on Apple devices it may also be used for the country-code check described above, the Trade Monitor presence service, and Google AdMob ads. Notification permission is optional and controls whether local and remote entry signal notifications can be shown. You can enable or disable alerts separately for each pair in the iOS Home screen. The app does not request precise device location. You can stop monitoring in the app and change notification permission in your device settings.</p>
 
   <h2>Children</h2>
   <p>Trade Monitor is a general market-information app and is not designed to collect personal information from children. It does not require an account or ask users to provide personal details.</p>
 
   <h2>Data retention and policy changes</h2>
-  <p>Signal history, notification history, and preferences remain in local app data until cleared or the app is uninstalled. Push subscriptions are retained by the Trade Monitor push service only while active and are removed when monitoring is stopped or the subscription expires. Bitget, ipapi.co, Unity/Tapjoy, Google, Apple, and Cloudflare determine their own retention and processing practices for information they receive, as described in their respective privacy notices. This policy may be updated when the app or its data practices change. The current policy will remain available at this URL.</p>
+  <p>Signal history, notification history, and preferences remain in local app data until cleared or the app is uninstalled. Android Firebase presence records are removed when the app stops or disconnects, and anonymous Firebase Authentication accounts are automatically deleted after 30 days of inactivity. iOS push subscriptions are retained by the Trade Monitor push service only while active and are removed when monitoring is stopped or the subscription expires. Bitget, ipapi.co, Unity, Google, Apple, Cloudflare and Firebase determine their own retention and processing practices for information they receive, as described in their respective privacy notices. This policy may be updated when the app or its data practices change. The current policy will remain available at this URL.</p>
 
   <h2>Contact</h2>
   <p>For privacy or support questions, contact Nikki Lodhi at <a href="mailto:lodhiboys74@gmail.com">lodhiboys74@gmail.com</a>.</p>
